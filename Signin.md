@@ -10,7 +10,6 @@
 | Parameters       | data type   | ex             |
 | ------------ | ------------- | ---------------- |
 | user_id      | string | hyeong            |
-| ------------ | ------------- | ---------------- |
 | user_pw     | string | 1111            |
 
 #### Success Response
