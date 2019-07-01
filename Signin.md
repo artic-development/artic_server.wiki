@@ -1,15 +1,18 @@
 회원가입 시
-#### URI
-~/auth/signin
+#### URL
+/auth/signin
 
-| Method       | URI    | Explanation             |
+| Method       | Content-type    | Explanation             |
 | ------------ | ------------- | ---------------- |
-| POST      | /auth/signin | 회원가입            |
+| POST      | application/x-www-form-urlencoded | 회원가입            |
 
-#### 응답예시
-```json
+#### 파라미터
+| Parameters       | data type   | ex             |
+| ------------ | ------------- | ---------------- |
+| user_id      | string | hyeong            |
+| ------------ | ------------- | ---------------- |
+| user_pw     | string | 1111            |
 
-```
 #### Success Response
 ```json
 
