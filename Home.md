@@ -7,7 +7,7 @@ API문서
 | ------------ | ------------- | ---------------- | ---------------- | 
 | [회원가입](https://github.com/artic-development/artic_server/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)      | /auth/signin | POST            |O| 
 | [신규 아티클 더보기](https://github.com/artic-development/artic_server/wiki/%EC%8B%A0%EA%B7%9C-%EC%95%84%ED%8B%B0%ED%81%B4-%EB%8D%94%EB%B3%B4%EA%B8%B0)      | /home/article/new | GET            |O| 
-| 신규 아티클 하나 선택시      | /home/article/new/:article_idx | GET            |O| 
+| [신규 아티클 하나 선택시](https://github.com/artic-development/artic_server/wiki/%EC%8B%A0%EA%B7%9C-%EC%95%84%ED%8B%B0%ED%81%B4-%ED%95%98%EB%82%98-%EC%84%A0%ED%83%9D%EC%8B%9C)      | /home/article/new/:article_idx | GET            |O| 
 | 신규 아카이브 더보기      | /home/archive/new | GET            |O| 
 | 신규 아카이브 하나 선택      | /home/archive/new/:archive_idx| GET            |O| 
 | 최근 읽은 아티클 보기      | /home/article/history | GET            |O| 
