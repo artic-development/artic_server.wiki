@@ -11,5 +11,5 @@ API문서
 | 신규 아카이브 더보기      | /home/archive/new | GET            |O| 
 | 신규 아카이브 하나 선택      | /home/archive/new/:archive_idx| GET            |O| 
 | 최근 읽은 아티클 보기      | /home/article/history | GET            |O| 
-| 아틱의 추천      | /home/article/pick | GET            | | 
+| [아틱의 추천](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B1%EC%9D%98-%EC%B6%94%EC%B2%9C)      | /home/article/pick | GET            |O| 
 | [카테고리별 아카이브](https://github.com/artic-development/artic_server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%B3%84-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%A1%B0%ED%9A%8C)      | /home/archive/category/:category_idx | GET            |O| 
