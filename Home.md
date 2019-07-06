@@ -29,7 +29,7 @@ API문서
 | [아티클 담기 취소]()      | /article/:archive_idx/article_idx | DELETE            || 
 | [아티클 좋아요/좋아요 취소]()      | /article/:article_idx/like | POST            || 
 | [아티클 읽기]()      | /article/:article_idx/history | POST            || 
-| [마이페이지 조회]()      | /mypage | GET            || 
+| [마이페이지 조회](https://github.com/artic-development/artic_server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C)      | /mypage | GET            || 
 | [마이페이지 수정]()      | /mypage | PUT            || 
 | [내 아카이브 목록]()      | /mypage/archive/mine |GET           || 
 | [스크랩 한 아카이브 목록]()      | /mypage/archive/scrap |GET           || 
