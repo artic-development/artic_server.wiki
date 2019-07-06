@@ -25,7 +25,7 @@ API문서
 | [아카이브 스크랩](https://github.com/artic-development/artic_server/wiki/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%8A%A4%ED%81%AC%EB%9E%A9)      | /archive/:archive_idx/scrap | POST            |O| 
 | [아티클 목록](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EB%AA%A9%EB%A1%9D)      | /article/:archive_idx | GET            |O| 
 | [아티클 등록]()      | /article/:archive_idx | POST            |O| 
-| [아티클 삭제]()      | /article/:article_idx | DELETE            |O| 
+| [아티클 삭제](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EC%82%AD%EC%A0%9C)      | /article/:article_idx | DELETE            |O| 
 | [아티클 담기](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EB%8B%B4%EA%B8%B0)      | /article/:archive_idx/:article_idx | POST            |O| 
 | [아티클 담기 취소](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EB%8B%B4%EA%B8%B0-%EC%B7%A8%EC%86%8C)      | /article/:archive_idx/article_idx | DELETE            |O| 
 | [아티클 좋아요/좋아요 취소](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EC%A2%8B%EC%95%84%EC%9A%94---%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)      | /article/:article_idx/like | POST            |O| 
