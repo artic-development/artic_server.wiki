@@ -25,7 +25,7 @@ API문서
 | [아티클 목록](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EB%AA%A9%EB%A1%9D)      | /article/:archive_idx | GET            || 
 | [아티클 등록]()      | /article/:archive_idx | POST            || 
 | [아티클 삭제]()      | /article/:article_idx | DELETE            || 
-| [아티클 담기]()      | /article/:archive_idx/:article_idx | POST            || 
+| [아티클 담기](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EB%8B%B4%EA%B8%B0)      | /article/:archive_idx/:article_idx | POST            || 
 | [아티클 담기 취소]()      | /article/:archive_idx/article_idx | DELETE            || 
 | [아티클 좋아요/좋아요 취소]()      | /article/:article_idx/like | POST            || 
 | [아티클 읽기]()      | /article/:article_idx/history | POST            || 
