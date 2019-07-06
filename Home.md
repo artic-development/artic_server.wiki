@@ -16,7 +16,7 @@ API문서
 | [최근 읽은 아티클 보기](https://github.com/artic-development/artic_server/wiki/%EC%B5%9C%EA%B7%BC-%EC%9D%BD%EC%9D%80-%EC%95%84%ED%8B%B0%ED%81%B4-%EB%8D%94%EB%B3%B4%EA%B8%B0)      | /home/article/history | GET            |O| 
 | [아틱의 추천](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B1%EC%9D%98-%EC%B6%94%EC%B2%9C)      | /home/article/pick | GET            |O| 
 | [카테고리별 아카이브](https://github.com/artic-development/artic_server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EB%B3%84-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%A1%B0%ED%9A%8C)      | /home/archive/category/:category_idx | GET            |O| 
-| [카테고리별]()      | /category | GET            || 
+| [카테고리별](https://github.com/artic-development/artic_server/wiki/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC)      | /category | GET            || 
 |[아카이브 조회](https://github.com/artic-development/artic_server/wiki/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)      | /archive/category/:category_idx | GET            |O| 
 |[아카이브 등록](https://github.com/artic-development/artic_server/wiki/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%93%B1%EB%A1%9D)      | /archive | POST            |O| 
 |[아카이브 수정](https://github.com/artic-development/artic_server/wiki/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%88%98%EC%A0%95)      | /archive/archive_idx | UPDATE            |O| 
