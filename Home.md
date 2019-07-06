@@ -30,7 +30,7 @@ API문서
 | [아티클 좋아요/좋아요 취소](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EC%A2%8B%EC%95%84%EC%9A%94---%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)      | /article/:article_idx/like | POST            || 
 | [아티클 읽기]()      | /article/:article_idx/history | POST            || 
 | [마이페이지 조회](https://github.com/artic-development/artic_server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C)      | /mypage | GET            || 
-| [마이페이지 수정]()      | /mypage | PUT            || 
+| [마이페이지 수정](https://github.com/artic-development/artic_server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%88%98%EC%A0%95)      | /mypage | PUT            || 
 | [내 아카이브 목록]()      | /mypage/archive/mine |GET           || 
 | [스크랩 한 아카이브 목록]()      | /mypage/archive/scrap |GET           || 
 | [알림]()      | /notification |GET           || 
