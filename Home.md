@@ -22,7 +22,7 @@ API문서
 |[아카이브 등록](https://github.com/artic-development/artic_server/wiki/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%93%B1%EB%A1%9D)      | /archive | POST            |O| 현영|
 |[아카이브 수정](https://github.com/artic-development/artic_server/wiki/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%88%98%EC%A0%95)      | /archive/{archive_idx} | UPDATE            |O| 현영|
 |[아카이브 삭제](https://github.com/artic-development/artic_server/wiki/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%82%AD%EC%A0%9C)      | /archive/{archive_idx} | DELETE            |O| 현영|
-| [아카이브 스크랩](https://github.com/artic-development/artic_server/wiki/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%8A%A4%ED%81%AC%EB%9E%A9)      | /archive/{archive_idx}/scrap | POST            |O| 영우|
+| [아카이브 스크랩](https://github.com/artic-development/artic_server/wiki/%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%8A%A4%ED%81%AC%EB%9E%A9)      | /archive/add/{archive_idx} | POST            |O| 영우|
 | [아티클 목록](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EB%AA%A9%EB%A1%9D)      | /archive/{archive_idx}/articles | GET            |O| 세은|
 | [아티클 등록](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EB%93%B1%EB%A1%9D)      | /archive/{archive_idx}/article | POST            |O| 세은|
 | [아티클 삭제](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EC%82%AD%EC%A0%9C)      | /archive/article/{article_idx} | DELETE            |O| 세은|
