@@ -28,7 +28,7 @@ API문서
 | [아티클 삭제](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EC%82%AD%EC%A0%9C)      | /archive/article/{article_idx} | DELETE            |O| 세은|
 | [아티클 담기](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EB%8B%B4%EA%B8%B0)      | /archive/{archive_idx}/article/{article_idx} | POST            |O| 세은|
 | [아티클 담기 취소](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EB%8B%B4%EA%B8%B0-%EC%B7%A8%EC%86%8C)      | /archive/{archive_idx}/article/{article_idx} | DELETE            |O|세은| 
-| [아티클 좋아요/좋아요 취소](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EC%A2%8B%EC%95%84%EC%9A%94---%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)      | /article/{article_idx}/like | POST            |O| 세은|
+| [아티클 좋아요/좋아요 취소](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EC%A2%8B%EC%95%84%EC%9A%94---%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C)      | /archive/article/{article_idx}/like | POST            |O| 세은|
 | [아티클 읽기 (아티클 클릭)](https://github.com/artic-development/artic_server/wiki/%EC%95%84%ED%8B%B0%ED%81%B4-%EC%9D%BD%EA%B8%B0-(%EC%95%84%ED%8B%B0%ED%81%B4-%ED%81%B4%EB%A6%AD))      | /archive/article/{article_idx}/history | POST            |O| 세은|
 | [마이페이지 조회](https://github.com/artic-development/artic_server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%A1%B0%ED%9A%8C)      | /mypage | GET            |O| 영우|
 | [마이페이지 수정](https://github.com/artic-development/artic_server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%88%98%EC%A0%95)      | /mypage | PUT            |O| 영우|
