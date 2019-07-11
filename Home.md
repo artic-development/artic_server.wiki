@@ -35,7 +35,7 @@ API문서
 | [마이페이지 수정](https://github.com/artic-development/artic_server/wiki/%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%88%98%EC%A0%95)      | /mypage | PUT            |O| 영우|
 | [내 아카이브 목록](https://github.com/artic-development/artic_server/wiki/%EB%82%B4-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EC%A1%B0%ED%9A%8C)      | /mypage/archive/mine |GET           |O|영우| 
 | [스크랩 한 아카이브 목록](https://github.com/artic-development/artic_server/wiki/%EC%8A%A4%ED%81%AC%EB%9E%A9%ED%95%9C-%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C-%EB%AA%A9%EB%A1%9D)      | /mypage/archive/scrap |GET           |O| 영우|
-| [알림 조회]()      | /notification |GET           || 영우|
-| [알림 추천아티클 알림 발송]()      | /notification/1 |POST           || 영우|
-| [알림 읽지않은 아티클 알림 발송]()      | /notification/2 |POST           || 영우|
+| [알림 조회](https://github.com/artic-development/artic_server/wiki/%EC%95%8C%EB%A6%BC%EC%A1%B0%ED%9A%8C)      | /notification |GET           |O| 영우|
+| [알림 추천아티클 알림 발송]()      | /notification/1 |POST           |O| 영우|
+| [알림 읽지않은 아티클 알림 발송]()      | /notification/2 |POST           |O| 영우|
 
