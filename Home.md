@@ -1,7 +1,7 @@
 ## **ARTIC SERVER API**
 ### BASE URL
-##### 15.164.11.203:3000 <br>
-##### https://articrew.ga
+##### 15.164.90.221:3333 <br>
+##### https://articrew.ga (아직 연결 안해 놓음)
 ---
 
 API문서
